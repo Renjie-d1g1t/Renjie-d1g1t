@@ -6,7 +6,7 @@ I make sure the positions, transactions and prices a wealth-management platform 
 
 ### What I've worked on
 
-**d1g1t** (wealth-management platform), Apr 2022 – Dec 2026. Joined as a Business Analyst, moved into engineering in 2025.
+**d1g1t** (wealth-management platform), Apr 2022 – Dec 2026.
 
 - **Reconciliation:** founding member and later owner of the daily custodian reconciliation service. It grew from scripts run by hand for each client into an automated AWS service covering 20+ custodian feeds.
 - **Data pipelines:** moved custodian loaders from AWS Lambda to Airflow, and built new ones.
