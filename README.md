@@ -15,6 +15,10 @@ I make sure the positions, transactions and prices a wealth-management platform 
 - **Platform upgrades:** ran reconciliation migrations across major versions, and led the technical side of a parallel run comparing old and new systems before go-live.
 - **AI-assisted engineering:** wrote the integration team's Claude Code guide and built pull request review agents.
 
+### Featured project
+
+**[recon-demo](https://github.com/Renjie-d1g1t/recon-demo):** a small reconciliation pipeline on made-up data. It refuses bad files, keeps daily history, and reports every position where the custodian and the internal book disagree. Built with Polars, Apache Iceberg, dbt and DuckDB.
+
 ### How I work
 
 - Check the row counts, not just the job status.
