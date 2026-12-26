@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 392" role="img" aria-labelledby="t d">
+<title id="t">A green job is not a successful load</title>
+<desc id="d">Three-panel comic. At 2 AM a robot says "Load complete!" beside a green check. An engineer with coffee asks "Nice. How many rows?" The robot, sweating beside a screen showing 0 rows, answers "Zero."</desc>
+<style>
+text{font-family:"Comic Neue","Comic Sans MS","Chalkboard SE",cursive;font-weight:700;fill:#1b1f24;text-anchor:middle}
+.ink{stroke:#1b1f24;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.pop{transform-box:fill-box;transform-origin:50% 100%;animation:pop .45s cubic-bezier(.3,1.6,.6,1) both}
+.p1{animation-delay:.4s}.p2{animation-delay:1.8s}.p3{animation-delay:3.4s}.p4{animation-delay:4.6s}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+.steam{animation:steam 2.6s ease-in-out infinite}
+.sweat{animation:sweat 1.8s ease-in infinite}
+.lamp{animation:lamp 1.6s ease-in-out infinite}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes steam{0%{opacity:0;transform:translateY(6px)}50%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes sweat{0%{opacity:0;transform:translateY(-4px)}25%{opacity:1}100%{opacity:0;transform:translateY(26px)}}
+@keyframes lamp{50%{fill:#ffb3a8}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="2.2" fill="#fff" opacity=".55"/></pattern>
+<clipPath id="clip"><rect width="300" height="300" rx="6"/></clipPath>
+<g id="robot">
+<path class="ink" d="M0-58V-76" fill="none"/>
+<path class="ink" d="M-40 34Q-62 46-54 74M40 34Q62 46 54 74" fill="none"/>
+<rect class="ink" x="-40" y="16" width="80" height="80" rx="12" fill="#8fa3b8"/>
+<rect class="ink" x="-20" y="34" width="40" height="22" rx="4" fill="#dfe7ef"/>
+<rect class="ink" x="-52" y="-58" width="104" height="72" rx="18" fill="#b9c8d8"/>
+</g>
+<g id="screen">
+<path class="ink" d="M0 40V66M-28 68H28" fill="none"/>
+<rect class="ink" x="-58" y="-42" width="116" height="84" rx="8" fill="#22303f"/>
+</g>
+</defs>
+<rect width="960" height="392" rx="14" fill="#fffdf5"/>
+
+<g transform="translate(15 15)"><g clip-path="url(#clip)">
+<rect width="300" height="300" fill="#a9cdf5"/><rect width="300" height="300" fill="url(#dots)"/>
+<rect class="ink" x="-10" y="262" width="320" height="60" fill="#6d97c9"/>
+<use xlink:href="#robot" href="#robot" x="82" y="196"/>
+<circle class="ink" cx="82" cy="116" r="7" fill="#3fb950"/>
+<g class="blink"><circle cx="62" cy="164" r="7" fill="#1b1f24"/><circle cx="102" cy="164" r="7" fill="#1b1f24"/></g>
+<path class="ink" d="M64 184Q82 202 100 184" fill="none"/>
+<use xlink:href="#screen" href="#screen" x="218" y="196"/>
+<path d="M192 196l18 18 34-36" fill="none" stroke="#3fb950" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="pop p1"><path class="ink" d="M126 18H272Q286 18 286 32V76Q286 90 272 90H152L122 118 128 90Q112 90 112 76V32Q112 18 126 18Z" fill="#fff"/>
+<text x="199" y="48" font-size="23">LOAD</text><text x="199" y="76" font-size="23">COMPLETE!</text></g>
+<rect class="ink" x="-6" y="-6" width="96" height="40" fill="#ffd33d"/><text x="45" y="24" font-size="17">2:00 AM</text>
+</g><rect class="ink" width="300" height="300" rx="6" fill="none"/></g>
+
+<g transform="translate(330 15)"><g clip-path="url(#clip)">
+<rect width="300" height="300" fill="#ffd978"/><rect width="300" height="300" fill="url(#dots)"/>
+<path class="ink" d="M122 310Q122 232 190 232Q258 232 258 310Z" fill="#3b6fb6"/>
+<path class="ink" d="M172 236L190 262 208 236" fill="#fff"/>
+<circle class="ink" cx="190" cy="180" r="48" fill="#f3c9a5"/>
+<path class="ink" d="M142 176Q136 122 190 122Q244 122 238 176Q222 146 196 150Q164 154 142 176Z" fill="#2b2b33"/>
+<g class="ink" fill="#fff"><circle cx="171" cy="184" r="14"/><circle cx="209" cy="184" r="14"/><path d="M185 184H195"/></g>
+<g class="blink"><circle cx="169" cy="185" r="4.500" fill="#1b1f24"/><circle cx="207" cy="185" r="4.500" fill="#1b1f24"/></g>
+<path class="ink" d="M180 212H200" fill="none"/>
+<path class="ink" d="M84 256Q62 256 62 270Q62 284 84 284" fill="none"/>
+<rect class="ink" x="82" y="244" width="46" height="50" rx="6" fill="#fff"/>
+<g class="ink steam" fill="none"><path d="M96 234Q90 226 96 218"/><path d="M114 234Q108 226 114 218"/></g>
+<g class="pop p2"><path class="ink" d="M34 18H214Q228 18 228 32V84Q228 98 214 98H164L160 120 136 98H34Q20 98 20 84V32Q20 18 34 18Z" fill="#fff"/>
+<text x="124" y="50" font-size="23">NICE. HOW</text><text x="124" y="80" font-size="23">MANY ROWS?</text></g>
+</g><rect class="ink" width="300" height="300" rx="6" fill="none"/></g>
+
+<g transform="translate(645 15)"><g clip-path="url(#clip)">
+<rect width="300" height="300" fill="#ff9d8f"/><rect width="300" height="300" fill="url(#dots)"/>
+<rect class="ink" x="-10" y="262" width="320" height="60" fill="#d9695b"/>
+<use xlink:href="#robot" href="#robot" x="82" y="196"/>
+<circle class="ink lamp" cx="82" cy="116" r="7" fill="#e5342b"/>
+<g class="ink" fill="#fff"><circle cx="62" cy="162" r="12"/><circle cx="102" cy="162" r="12"/></g>
+<circle cx="66" cy="164" r="4.500" fill="#1b1f24"/><circle cx="106" cy="164" r="4.500" fill="#1b1f24"/>
+<path class="ink" d="M62 192L70 186 78 192 86 186 94 192 102 186" fill="none"/>
+<path class="ink sweat" d="M146 142Q136 158 146 162Q156 158 146 142Z" fill="#7cc4ff" stroke-width="3"/>
+<use xlink:href="#screen" href="#screen" x="218" y="196"/>
+<text x="218" y="204" font-size="22" style="fill:#ff7b72">0 ROWS</text>
+<g class="pop p3"><path class="ink" d="M134 24H262Q276 24 276 38V70Q276 84 262 84H150L122 112 128 84Q120 82 120 70V38Q120 24 134 24Z" fill="#fff"/>
+<text x="198" y="65" font-size="30">…ZERO.</text></g>
+</g><rect class="ink" width="300" height="300" rx="6" fill="none"/></g>
+
+<text class="pop p4" x="480" y="363" font-size="27">A green job is not a successful load.</text>
+</svg>
